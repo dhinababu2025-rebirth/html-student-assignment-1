@@ -1,0 +1,108 @@
+<!-- Document type , here we have chosen html5 -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+ <head>
+  <meta charset="UTF-8">   
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complex Table in HTML</title>
+
+<style>
+
+.page-header {
+	position: relative;
+	padding: 5px;
+	border: 2px solid grey;
+	background: lightblue;
+}
+.page-header h1 {
+	border: 2px solid lightblue; /*hidden in background color*/
+	padding: 2px;
+	
+}
+
+nav .menu{
+	position: absolute;
+	display: flex;
+	}
+nav ul {
+	display: flex;
+	
+}
+nav ul li {
+	flex: 3;
+	list-style: none;
+	padding: 5px;
+	
+}
+nav ul .submenu {
+	display: none;
+}
+nav li:hover .submenu {
+	display: block;
+}
+
+
+nav a {
+	text-decoration: none;
+}
+
+</style>
+
+ </head>
+
+
+
+ <body>
+
+
+  <header class="page-header">
+    <h1 align="center">Semantic Tags in HTML5</h1>
+
+    <nav class="menu">
+      <ul>
+	<li><a href="./index.html">Home</a></li>
+	<li><a href="">&lt;table&gt;</a>
+		<ul class="submenu">
+		 <li><a href="./simple-table.html">Simple</a></li>
+		 <li><a href="./complex-table.html">Complex</a></li>
+		</ul>
+	</li>
+	<li><a href="./registeration-form.html">&lt;form&gt;</a></li>
+	<li><a href="./validation-form.html">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<button id="top"><a href="#bottom">Move to bottom</a></button>
+<main style="text-align: center;">
+<h2 align="center">Enter your account info</h2>
+<form method="POST" name="sign-in">
+<label for="name">Name:</label>
+<input id="name" type="text" name="name" placeholder="Enter your full name">
+<br><br>
+<label for="email">Email:</label>
+<input id="email" type="email" name="uid" placeholder required>
+<br><br>
+<label for="pwd">Password:</label>
+<input id="pwd" type="password" name="password">
+<br><br>
+<button type="submit">Submit</button>
+</form>
+<br><br>
+<div style="text-align: center;">
+<button><a href="./registeration-form.html">create new account</a></button>
+</div>
+<br><br>
+</main
+<button id="bottom"><a href="#top">Move to top</a></button>
+
+<footer>
+  <p>page footer: &copy; 2025 Semantic HTML Example. Contact: <a href="mailto:dhinababu2025@gmail.com">email link</a></p>
+</footer>
+ </body>
+
+</html>

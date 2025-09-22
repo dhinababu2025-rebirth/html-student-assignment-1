@@ -1,0 +1,145 @@
+<!-- Document type , here we have chosen html5 -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+ <head>
+  <meta charset="UTF-8">   
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Table in HTML</title>
+
+<style>
+
+.page-header {
+	position: relative;
+	padding: 5px;
+	border: 2px solid grey;
+	background: lightblue;
+}
+.page-header h1 {
+	border: 2px solid lightblue; /*hidden in background color*/
+	padding: 2px;
+	
+}
+
+nav .menu{
+	position: absolute;
+	display: flex;
+	}
+nav ul {
+	display: flex;
+	
+}
+nav ul li {
+	flex: 3;
+	list-style: none;
+	padding: 5px;
+	
+}
+nav ul .submenu {
+	display: none;
+}
+nav li:hover .submenu {
+	display: block;
+}
+
+
+nav a {
+	text-decoration: none;
+}
+
+</style>
+
+ </head>
+
+
+
+ <body>
+
+
+  <header class="page-header">
+    <h1 align="center">Semantic Tags in HTML5</h1>
+
+    <nav class="menu">
+      <ul>
+	<li><a href="./index.html">Home</a></li>
+	<li><a href="">&lt;table&gt;</a>
+		<ul class="submenu">
+		 <li><a href="./simple-table.html">Simple</a></li>
+		 <li><a href="./complex-table.html">Complex</a></li>
+		</ul>
+	</li>
+	<li><a href="./registeration-form.html">&lt;form&gt;</a></li>
+	<li><a href="./validation-form.html">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<button id="top"><a href="#bottom">Move to bottom</a></button>
+
+<main style="text-align: center; max-width: 600px; margin: 0 auto;">
+<h1>A Simple Table in HTML</h1>
+    <p>Here I have used all the table tags as follows,
+<section style="max-width: 400px; text-align: left; margin: 0 auto;">
+<ol>
+	<li>&lt;table&gt; to create the tablular column</li>
+	<li>&lt;caption&gt; to provide the table title above the table</li>
+	<li>&lt;thead&gt; to create table header</li>
+	<li>&lt;th&gt; to enter heading sections in the table-row(tr)</li>
+	<li>&lt;tbody&gt; for covering the rows of data under the heading</li>
+	<li>&lt;tr&gt; to create each row</li>
+	<li>&lt;td&gt; to enter corresponding(under the th) data inside each row(tr)</li>
+	<li>&lt;tfoot&gt; to conclude the table</li>
+	
+</ol>
+</section>
+</p>
+
+    <table style="text-align: center; max-width: 400px; margin-left: auto; margin-right: auto;" border="1" cellpadding="10" cellspacing="0">
+        <caption style="border: 1px solid;">Table Title using &lt;caption&gt;</caption>
+        <thead>
+            <tr>
+                    <th>S.No</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>John Doe</td>
+                <td>22</td>
+                <td>Computer Science</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Jane Smith</td>
+                <td>24</td>
+                <td>Mathematics</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sam Brown</td>
+                <td>23</td>
+                <td>Physics</td>
+            </tr>
+        </tbody>
+        <tfoot align="center">
+            <tr>
+                <td colspan="4">End of the table</td>
+            </tr>
+    </table>
+
+</main>
+<br><br>
+<button id="bottom"><a href="#top">Move to top</a></button>
+
+<footer>
+  <p>page footer: &copy; 2025 Semantic HTML Example. Contact: <a href="mailto:dhinababu2025@gmail.com">email link</a></p>
+</footer>
+ </body>
+
+</html>

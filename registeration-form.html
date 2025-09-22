@@ -1,0 +1,153 @@
+<!-- Document type , here we have chosen html5 -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+ <head>
+  <meta charset="UTF-8">   
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registeration Form in HTML</title>
+
+<style>
+
+.page-header {
+	position: relative;
+	padding: 5px;
+	border: 2px solid grey;
+	background: lightblue;
+}
+.page-header h1 {
+	border: 2px solid lightblue; /*hidden in background color*/
+	padding: 2px;
+	
+}
+
+nav .menu{
+	position: absolute;
+	display: flex;
+	}
+nav ul {
+	display: flex;
+	
+}
+nav ul li {
+	flex: 3;
+	list-style: none;
+	padding: 5px;
+	
+}
+nav ul .submenu {
+	display: none;
+}
+nav li:hover .submenu {
+	display: block;
+}
+
+
+nav a {
+	text-decoration: none;
+}
+
+</style>
+
+ </head>
+
+
+
+ <body>
+
+
+  <header class="page-header">
+    <h1 align="center">Semantic Tags in HTML5</h1>
+
+    <nav class="menu">
+      <ul>
+	<li><a href="./index.html">Home</a></li>
+	<li><a href="">&lt;table&gt;</a>
+		<ul class="submenu">
+		 <li><a href="./simple-table.html">Simple</a></li>
+		 <li><a href="./complex-table.html">Complex</a></li>
+		</ul>
+	</li>
+	<li><a href="./registeration-form.html">&lt;form&gt;</a></li>
+	<li><a href="./validation-form.html">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<button id="top"><a href="#bottom">Move to bottom</a></button>
+
+
+<form method="POST" name="sign-in" style="max-width: 600px; margin-left: auto; margin-right: auto;">
+<div style="display: flex; align-items: center; justify-content: space-between; max-width: 500px;">
+<h2><strong><u>Registration Form</u></strong></h2>
+<img src="./images/ait-logo.png" alt="AchieversIT logo" height="50px">
+</div>
+<br>
+<label for="fn">First Name:</label>
+<input id="fn" type="text" name="fname" placeholder="First Name">
+<label for="ln">Last Name:</label>
+<input id="ln" type="text" name="lname" placeholder="Last Name">
+<br><br>
+<label for="dob">Date of Birth</label>
+<input id="dob" type="date" name="dob">
+<label for="gend" style="margin-right: 5px; margin-left: 45px;">Gender</label>
+<input id="gend" type="radio" name="gender" value="male">Male
+<input id="gend" type="radio" name="gender" value="female">Female
+<input id="gend" type="radio" name="gender" value="trans">Other
+
+<br><br>
+<label for="phn">Phone</label>
+<input id="phn" style="width: 200px" type="number" name="uid" min="6000000000" max="9999999999" minlength="10" maxlength="10" placeholder="enter 10 digit valid ph no" required>
+<label for="email" style="margin-left: 35px;">Email</label>
+<input id="email" type="email" name="uid" placeholder="eg. xyz@email.com" required>
+<br><br>
+
+<h3>Address</h3>
+<input type="text" name="address-1" maxlength="100" style="width: 415px;" placeholder="Enter your address - line 1">
+<br><br>
+<input type="text" name="address-2" maxlength="100" style="width: 415px;" placeholder="Enter your address - line 2">
+<br><br>
+<input type="text" name="city" maxlength="15" style="width: 200px;" placeholder="City">
+<input type="text" name="state" maxlength="15" style="width: 200px;" placeholder="State">
+
+<br><br>
+<input type="number" name="city" maxlength="6" style="width: 200px;" placeholder="Pincode">
+<select style="width: 200px">
+	<option>Country</option>
+	<option>India</option>
+	<option>Canada</option>
+</select>
+<br><br>
+<label><b>Level of Education:</b></label>
+<input type="checkbox" name="college">College
+<input type="checkbox" name="bachelors">UG
+<input type="checkbox" name="masters">PG
+<br><br>
+
+<label>Comments</label>
+<br>
+<textarea></textarea>
+<br><br>
+<label for="pwd">Password:</label>
+<input id="pwd" type="password" name="password">
+<label for="pwd">Confirm Password:</label>
+<input id="pwd" type="password" name="password">
+<br><br>
+<button type="submit">Submit</button>
+</form>
+<br><br>
+<div style="max-width: 200px; margin: 0 auto;">
+<button><a href="./registeration-form.html">create new account</a></button>
+</div>
+<br><br>
+<button id="bottom"><a href="#top">Move to top</a></button>
+
+<footer>
+  <p>page footer: &copy; 2025 Semantic HTML Example. Contact: <a href="mailto:dhinababu2025@gmail.com">email link</a></p>
+</footer>
+ </body>
+
+</html>

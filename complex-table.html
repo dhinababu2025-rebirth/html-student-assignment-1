@@ -1,0 +1,148 @@
+<!-- Document type , here we have chosen html5 -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+ <head>
+  <meta charset="UTF-8">   
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complex Table in HTML</title>
+
+<style>
+
+.page-header {
+	position: relative;
+	padding: 5px;
+	border: 2px solid grey;
+	background: lightblue;
+}
+.page-header h1 {
+	border: 2px solid lightblue; /*hidden in background color*/
+	padding: 2px;
+	
+}
+
+nav .menu{
+	position: absolute;
+	display: flex;
+	}
+nav ul {
+	display: flex;
+	
+}
+nav ul li {
+	flex: 3;
+	list-style: none;
+	padding: 5px;
+	
+}
+nav ul .submenu {
+	display: none;
+}
+nav li:hover .submenu {
+	display: block;
+}
+
+
+nav a {
+	text-decoration: none;
+}
+
+</style>
+
+ </head>
+
+
+
+ <body>
+
+
+  <header class="page-header">
+    <h1 align="center">Semantic Tags in HTML5</h1>
+
+    <nav class="menu">
+      <ul>
+	<li><a href="./index.html">Home</a></li>
+	<li><a href="">&lt;table&gt;</a>
+		<ul class="submenu">
+		 <li><a href="./simple-table.html">Simple</a></li>
+		 <li><a href="./complex-table.html">Complex</a></li>
+		</ul>
+	</li>
+	<li><a href="./registeration-form.html">&lt;form&gt;</a></li>
+	<li><a href="./validation-form.html">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<button id="top"><a href="#bottom">Move to bottom</a></button>
+
+<main style="max-width: 600px; text-align: center; margin: 0 auto;">
+<h1>A Complex Table in HTML</h1>
+    <p>Here I have merged different rows and columns containing same data, by using the following attributes in &lt;tr&gt; and &lt;td&gt; ,
+<section style="max-width: 300px; margin: 0 auto; text-align: left;">
+<ol>
+	<li>&lt;th/td rowspan=" "&gt; to merge rows</li>
+	<li>&lt;th/td colspan=" "&gt; to merge columns</li>
+	
+</ol>
+</section>
+</p>
+<section style="max-width: 400px; margin: 0 auto">
+    <table border="1" cellpadding="10" cellspacing="0">
+        <caption style="border: 1px solid;">rowspan and colspan</caption>
+        <thead>
+	    
+            <tr>
+                    <th rowspan="2">S.No</th>
+                    <th colspan="2">Name</th>
+                    <th rowspan="2">Age</th>
+                    <th rowspan="2">Course</th>
+            </tr>
+	    <tr>
+
+		<th>First Name</th>
+		<th>Last Name</th>
+	
+	    </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>John</td>
+		<td>Doe</td>
+                <td rowspan="2">22</td>
+                <td>Computer Science</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Jane</td>
+		<td>Smith</td>
+                <td rowspan="2">Mathematics</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sam</td>
+		<td>Brown</td>
+                <td>23</td>
+                
+            </tr>
+        </tbody>
+        <tfoot align="center">
+            <tr>
+                <td colspan="5">End of the table</td>
+            </tr>
+    </table>
+</section>
+</main>
+
+<button id="bottom"><a href="#top">Move to top</a></button>
+
+<footer>
+  <p>page footer: &copy; 2025 Semantic HTML Example. Contact: <a href="mailto:dhinababu2025@gmail.com">email link</a></p>
+</footer>
+ </body>
+
+</html>

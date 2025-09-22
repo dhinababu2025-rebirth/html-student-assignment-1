@@ -1,0 +1,184 @@
+<!-- Document type , here we have chosen html5 -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+<!-- This is (head) of the page, its used to provide technically supportive information of the page like Page title, characterset, meta info, external links for CSS, etc.,-->
+ <head>
+<!-- charset: supports almost all characters we use -->
+  <meta charset="UTF-8">   
+<!-- viewport: Automatically adopts the page according to the screen size -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- title displays on the browser tab of this web page -->
+  <title>Complete semantics in html5</title>
+
+<style>
+
+.page-header {
+	/*display: flex;*/
+	/*align-items: center;*/
+	position: relative;
+	padding: 5px;
+	border: 2px solid grey;
+	background: lightblue;
+}
+.page-header h1 {
+	border: 2px solid lightblue; /*hidden in background color*/
+	padding: 2px;
+	
+}
+
+nav .menu{
+	position: absolute;
+	display: flex;
+	}
+nav ul {
+	display: flex;
+	
+}
+nav ul li {
+	flex: 3;
+	list-style: none;
+	padding: 5px;
+	
+}
+nav ul .submenu {
+	display: none;
+}
+nav li:hover .submenu {
+	display: block;
+}
+
+
+nav a {
+	text-decoration: none;
+}
+
+</style>
+
+ </head>
+
+
+
+<!-- (body) is the root tag of html documents -->
+ <body>
+
+<!-- (header) tag Represents the introductory content of a web page (contains page-heading and nav menu) or any other section like (article), (section), (aside), and (main) -->
+  <header class="page-header">
+    <h1 align="center">Semantic Tags in HTML5</h1>
+
+<!-- (nav) Defines navigation links, such as menus or table of contents. here the main menu of website -->
+    <nav class="menu">
+      <ul>
+	<li><a href="./index.html">Home</a></li>
+	<li><a href="">&lt;table&gt;</a>
+		<ul class="submenu">
+		 <li><a href="./simple-table.html">Simple</a></li>
+		 <li><a href="./complex-table.html">Complex</a></li>
+		</ul>
+	</li>
+	<li><a href="./registeration-form.html">&lt;form&gt;</a></li>
+	<li><a href="./validation-form.html">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<button id="top"><a href="#bottom">Move to bottom</a></button>
+
+<!-- (main) Specifies the main content of the document, unique and central to the page -->
+  <main>
+    <section style="max-width: 600px; margin: 0 auto;">
+	<h2>List of Semantic Tags in HTML:</h2>
+	<article>
+	 <header>
+	  <h3>Explainations found in VS code editor</h3>
+	    <p>Posted on <time datetime="16-09-2025">16-Sept-2025</time> by <address>Dhina <em>(ref: github copilot)</em></address></p>
+                </header>
+            <p>
+	 </header>
+
+<p>
+<strong>Semantic tags in HTML are elements that clearly describe their meaning and purpose in the document structure, making code more readable and accessible.</strong> Here are the main semantic tags and their explanations:
+<ol>
+<li> &lt;header&gt;  
+   Represents introductory content, typically a group of navigational links or a site/section heading.
+</li>
+<li> &lt;nav&gt; 
+   Defines navigation links, such as menus or tables of contents.
+</li>
+<li> &lt;main&gt;  
+   Specifies the main content of the document, unique and central to the page.
+</li>
+<li> &lt;section&gt; 
+   Represents a standalone section, often with a heading, that groups related content.
+</li>
+<li> &lt;article&gt; 
+   Contains independent, self-contained content, like a blog post, news article, or forum post.
+</li>
+<li> &lt;aside&gt; 
+   Holds content tangentially related to the main content, such as sidebars, pull quotes, or advertisements.
+</li>
+<li> &lt;footer&gt;  
+   Defines the footer for a section or page, typically containing copyright, contact info, or related links.
+</li>
+<li> &lt;figure&gt;  
+   Encapsulates media, such as images, diagrams, or code snippets, along with an optional caption.
+</li>
+<li> &lt;figcaption&gt; 
+   Provides a caption or description for the content inside $lt;figure&gt;.
+</li>
+<li> &lt;mark&gt; 
+    Highlights or marks text for reference or emphasis.
+</li>
+<li> &lt;time&gt;  
+    Represents a specific time or date.
+</li>
+<li> &lt;details&gt; 
+    Creates a disclosure widget that users can open or close to reveal additional information.
+</li>
+<li> &lt;summary&gt;  
+    Provides a summary or heading for the content of a &lt;details&gt; element.
+</li>
+<li> &lt;address&gt;  
+    Specifies contact information for the author or owner of a document or section.
+</li>
+<li> &lt;em&gt;  
+    Emphasizes text, usually displayed in italics.
+</li>
+<li> &lt;strong&gt; 
+    Indicates strong importance, usually displayed in bold.</li>
+</ol>
+
+<strong>These tags help browsers, search engines, and assistive technologies understand the structure and meaning of your content, improving accessibility and SEO.
+</strong>
+	    </p>
+		<figure>
+			<img src="./images/avatar-fire-ash.webp" alt="avatar-fire-ash-poster" width="600px">
+			<figcaption>Avatar - Fire & Ash (this text is embedded in &lt;figcaption&gt;)</figcaption>
+		</figure>
+	<footer>
+	<p><em>&lt;footer&gt; defines the footer for a section or page, typically containing copyright, contact info, or related links. This is footer of the current section.</em></p>
+	    <p>&lt;mark&gt; tag in footer of this article: <mark>html5</mark>, <mark>semantic</mark></p>
+	</footer>
+	</article>
+    </section>
+  </main>
+  
+  <aside style="max-width: 600px; margin: 0 auto;">
+    <h2>Related links: (aside tag)</h2>
+    <ul>
+	<li><a href="">dummy link1</a></li>
+	<li><a href="">dummy link2</a></li>
+    </ul>
+  </aside>
+
+<button id="bottom"><a href="#top">Move to top</a></button>
+
+<footer>
+  <p>page footer: &copy; 2025 Semantic HTML Example. Contact: <a href="mailto:dhinababu2025@gmail.com">email link</a></p>
+</footer>
+ </body>
+
+</html>
